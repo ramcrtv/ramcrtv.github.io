@@ -1,11 +1,11 @@
-title: KjvRam
-description:  Here, you can find cool stuff I work on.
+title: RAMNV
+description:  MUSICIAN | PRODUCER | ENGINEER | ARTIST
 remote_theme: tuur29/pages-themes-cayman
 darkmode: true
 color:
   header: "#000"
-  gradient_left: "#ff2400"
-  gradient_right: "#a020f0"
+  gradient_left: "#111"
+  gradient_right: "#111"
 logo_url: 
 gems:
 - jekyll-seo-tag
